@@ -5,7 +5,7 @@ import * as dotenv from "dotenv";
 dotenv.config();
 
 const app = express.default();
-const port = 3000;
+const port = process.env.PORT || 8080;
 
 app.get("/", (req: Request, res: Response) => {
   res.send("Hello from Express with TypeScript!");
